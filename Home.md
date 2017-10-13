@@ -5,7 +5,7 @@
   Oscar Ujaque Perez
   
   
-### Files attached:
+### Attached files:
 
 **1)** **scraping.py file**: It contains the Python code that generates the web scraping for the following webs:
 
@@ -26,4 +26,5 @@ For the first web:
 For the second web:
 + Ibex35.csv: this file contains the main results of the IBEX35 in global.
 + EnterprisesShares: this file contains the main changes of each enterprise from Ibex35.
-                
+  
+**3) Answers sheet** : PDF file that contains the responses of the practice tasks.              
