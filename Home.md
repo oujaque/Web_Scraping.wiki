@@ -4,7 +4,9 @@
 ### Author : 
   Oscar Ujaque Perez
   
-  
+### Email : 
+   oujaque@uoc.edu
+
 ### Attached files:
 
 **1)** **scraping.py file**: It contains the Python code that generates the web scraping for the following webs:
