@@ -7,7 +7,7 @@
   
 ### Files attached:
 
-1) `**`_scraping.py file_``**: It contains the Python code that generates the web scraping for the following webs:
+1) **scraping.py file**: It contains the Python code that generates the web scraping for the following webs:
 
 http://www.superdeporte.es/deportes/futbol/primera-division/clasificacion-liga.html
 http://www.borsabcn.es/esp/aspx/Mercados/Precios.aspx?indice=ESI100000000
